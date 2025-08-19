@@ -25,7 +25,7 @@ Sou um Desenvolvedor Fullstack apaixonado por tecnologia e inovação. Atualment
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ## 📌 Projetos Destacados
-[![Repo Name](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=sl-startup-api&theme=dracula)]([https://github.com/PedroDmMaia/nome-do-repositorio](https://github.com/PedroDmMaia/sl-startup-api))
+[![Repo Name](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=sl-startup-api&theme=dracula)]([https://github.com/PedroDmMaia/sl-startup-api](https://github.com/PedroDmMaia/sl-startup-api))
 
 ## 📫 Como me encontrar
 - ✉️ Email: [pedrodelmonico@hotmail.com](mailto:pedrodelmonico@hotmail.com)
