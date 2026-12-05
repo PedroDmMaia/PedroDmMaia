@@ -27,7 +27,7 @@
 
 ### 👋 Prazer — sou o Pedro Delmonico
 
-Construo software **full stack** com foco em **APIs robustas**, **apps mobile** e **soluções na nuvem**.  
+Construo software **full stack** com foco em **APIs**, **desktop**, **mobile** e **cloud**.  
 Gosto de levar ideias até produção: autenticação, banco, deploy e experiência do usuário no mesmo fluxo.
 
 </div>
@@ -44,15 +44,16 @@ Gosto de levar ideias até produção: autenticação, banco, deploy e experiên
 <p align="center"><em>Videoconferência em tempo real</em></p>
 <p align="center">
   <img src="https://img.shields.io/badge/WebRTC-LiveKit-ff4b4b?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Multiplataforma-Android%20%2B%20API-58a6ff?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Multiplataforma-Win%20%2B%20Android%20%2B%20API-58a6ff?style=flat-square"/>
 </p>
 
 <p align="justify">
-Ecossistema para salas online com <strong>áudio, vídeo, chat e compartilhamento de tela</strong>. API central em produção e cliente Android nativo alinhado à mesma experiência do desktop/web.
+Ecossistema para salas online com <strong>áudio, vídeo, chat e compartilhamento de tela</strong>. API em produção, cliente <strong>Windows</strong> (Java + JCEF + Rust) e app <strong>Android</strong> nativo — mesma experiência de ponta a ponta.
 </p>
 
 <p align="center">
-  <a href="https://github.com/PedroDmMaia/ReallyMeet-back"><strong>ReallyMeet-back</strong></a> · NestJS, Prisma, JWT, LiveKit<br/>
+  <a href="https://github.com/PedroDmMaia/ReallyMeet-back"><strong>ReallyMeet-back</strong></a> · NestJS, Prisma, JWT<br/>
+  <a href="https://github.com/PedroDmMaia/Really-desktop"><strong>Really-desktop</strong></a> · Java 21, JCEF, Rust<br/>
   <a href="https://github.com/PedroDmMaia/Really-mobile"><strong>Really-mobile</strong></a> · Kotlin, Compose, Hilt
 </p>
 
@@ -91,7 +92,8 @@ API em <strong>Java 17</strong> para criar URLs curtas, persistir metadados no <
 
 ```mermaid
 graph LR
-  M[📱 Android] --> A[⚡ NestJS API]
+  W[🪟 Desktop] --> A[⚡ NestJS API]
+  M[📱 Android] --> A
   A --> D[(🗄️ MySQL)]
   A --> L[🎬 LiveKit]
 ```
@@ -105,8 +107,9 @@ graph LR
 <div align="center">
 
 [![ReallyMeet-back](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=ReallyMeet-back&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/ReallyMeet-back)
-[![Really-mobile](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-mobile&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/Really-mobile)
+[![Really-desktop](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-desktop&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/Really-desktop)
 
+[![Really-mobile](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-mobile&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/Really-mobile)
 [![URL-shortener](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=URL-shortener&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/URL-shortener)
 
 </div>
@@ -117,7 +120,7 @@ graph LR
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=kotlin,java,ts,nodejs,nestjs,react,nextjs,angular,aws,docker,terraform,mysql,git,githubactions&perline=7)](https://skillicons.dev/icons)
+[![Skills](https://skillicons.dev/icons?i=kotlin,java,rust,ts,nodejs,nestjs,react,nextjs,aws,docker,terraform,mysql,git,githubactions&perline=7)](https://skillicons.dev/icons)
 
 </div>
 
