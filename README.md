@@ -1,33 +1,69 @@
-# Olá, eu sou o Pedro Delmonico! 👋
+<div align="center">
 
-## 🚀 Sobre Mim
-Sou um Desenvolvedor Fullstack apaixonado por tecnologia e inovação. Atualmente trabalho na área de publicidade, mas estou em transição de carreira para o mundo do desenvolvimento de software.
+# Pedro Maia
 
-- 🎓 Formado em **Análise e Desenvolvimento de Sistemas (ADS)**
-- 🎓 Cursando **Engenharia de Software**
-- 💻 Desenvolvedor Fullstack com experiência em diversas tecnologias
+**Desenvolvedor Full Stack** · São Paulo, Brasil
 
-## 🛠 Habilidades Técnicas
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodmmaia/)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrodelmonico@hotmail.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pedrodelmonicomaia.com.br/)
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+</div>
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+---
 
-### DevOps & Ferramentas
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+Olá! Sou o **Pedro Delmonico**, estudante de **Engenharia de Software** e formado em **ADS**. Trabalho com desenvolvimento full stack e estou construindo produtos ponta a ponta — da API ao cliente mobile e web.
 
-## 📌 Projetos Destacados
-[![Repo Name](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=sl-startup-api&theme=dracula)]([https://github.com/PedroDmMaia/sl-startup-api](https://github.com/PedroDmMaia/sl-startup-api))
+## Projetos em destaque
 
-## 📫 Como me encontrar
-- ✉️ Email: [pedrodelmonico@hotmail.com](mailto:pedrodelmonico@hotmail.com)
-- 💼 LinkedIn: [Seu perfil](https://www.linkedin.com/in/pedrodmmaia/)
-- 🌐 Portfólio: [Seu site](https://pedrodelmonicomaia.com.br/)
+### Really Meet — ecossistema de videoconferência
+
+Plataforma em tempo real (WebRTC / **LiveKit**) com autenticação, salas, chat e compartilhamento de tela. Monorepo com API central e clientes multiplataforma.
+
+| Repositório | Papel | Stack |
+|-------------|--------|--------|
+| [**ReallyMeet-back**](https://github.com/PedroDmMaia/ReallyMeet-back) | API REST, auth JWT, salas, tokens LiveKit, deploy em produção | `NestJS` `TypeScript` `Prisma` `MySQL` `Swagger` |
+| [**Really-mobile**](https://github.com/PedroDmMaia/Really-mobile) | Cliente Android nativo (lobby, pré-join, reunião LiveKit) | `Kotlin` `Jetpack Compose` `Hilt` `Retrofit` `LiveKit` |
+
+```text
+Mobile (Kotlin) ──► API NestJS ──► MySQL
+                         │
+                         └──► LiveKit (mídia WebRTC)
+```
+
+[![ReallyMeet-back](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=ReallyMeet-back&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/ReallyMeet-back)
+[![Really-mobile](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-mobile&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/Really-mobile)
+
+---
+
+### URL Shortener — encurtador serverless na AWS
+
+Encurtamento de URLs com **Java 17** e arquitetura **serverless**: API Gateway + Lambda, persistência em **S3**, redirecionamento HTTP e infraestrutura como código com **Terraform**.
+
+- Criação de links curtos com código customizado e data de expiração
+- Redirect `302` / `410` para URLs expiradas
+- CI com GitHub Actions e deploy via Terraform
+
+[![URL-shortener](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=URL-shortener&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/URL-shortener)
+
+`Java 17` · `AWS Lambda` · `API Gateway` · `Amazon S3` · `Terraform` · `Maven`
+
+---
+
+## Stack que uso no dia a dia
+
+**Frontend:** React · Next.js · Angular · Tailwind CSS  
+
+**Backend:** Node.js · NestJS · Java · Prisma · REST  
+
+**Mobile & real-time:** Kotlin · Compose · WebRTC · LiveKit  
+
+**Cloud & DevOps:** AWS · Docker · Terraform · Git · GitHub Actions  
+
+---
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=PedroDmMaia&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
+
+</div>
