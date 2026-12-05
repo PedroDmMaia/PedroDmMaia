@@ -1,69 +1,149 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,58a6ff,1f6feb,8957e5&height=220&section=header&text=Pedro%20Maia&fontSize=48&fontColor=ffffff&animation=twinkling"/>
+
 <div align="center">
 
-# Pedro Maia
+<img src="https://github.com/PedroDmMaia.png" width="120" style="border-radius:50%" alt="Foto de perfil"/>
 
-**Desenvolvedor Full Stack** · São Paulo, Brasil
+<br/><br/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack;Produtos+de+ponta+a+ponta;Kotlin+%E2%80%A2+NestJS+%E2%80%A2+AWS+Serverless)](https://git.io/typing-svg)
+
+<br/>
+
+📍 São Paulo · Brasil · Formado em **ADS** · Cursando **Engenharia de Software**
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrodmmaia/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrodelmonico@hotmail.com)
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pedrodelmonicomaia.com.br/)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrodelmonico@hotmail.com)
+[![Portfólio](https://img.shields.io/badge/Portfólio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedrodelmonicomaia.com.br/)
+[![Profile views](https://komarev.com/ghpvc/?username=PedroDmMaia&color=58a6ff&style=for-the-badge&label=Visitas)](https://github.com/PedroDmMaia)
 
 </div>
 
 ---
 
-Olá! Sou o **Pedro Delmonico**, estudante de **Engenharia de Software** e formado em **ADS**. Trabalho com desenvolvimento full stack e estou construindo produtos ponta a ponta — da API ao cliente mobile e web.
+<div align="center">
 
-## Projetos em destaque
+### 👋 Prazer — sou o Pedro Delmonico
 
-### Really Meet — ecossistema de videoconferência
+Construo software **full stack** com foco em **APIs robustas**, **apps mobile** e **soluções na nuvem**.  
+Gosto de levar ideias até produção: autenticação, banco, deploy e experiência do usuário no mesmo fluxo.
 
-Plataforma em tempo real (WebRTC / **LiveKit**) com autenticação, salas, chat e compartilhamento de tela. Monorepo com API central e clientes multiplataforma.
+</div>
 
-| Repositório | Papel | Stack |
-|-------------|--------|--------|
-| [**ReallyMeet-back**](https://github.com/PedroDmMaia/ReallyMeet-back) | API REST, auth JWT, salas, tokens LiveKit, deploy em produção | `NestJS` `TypeScript` `Prisma` `MySQL` `Swagger` |
-| [**Really-mobile**](https://github.com/PedroDmMaia/Really-mobile) | Cliente Android nativo (lobby, pré-join, reunião LiveKit) | `Kotlin` `Jetpack Compose` `Hilt` `Retrofit` `LiveKit` |
+<br/>
 
-```text
-Mobile (Kotlin) ──► API NestJS ──► MySQL
-                         │
-                         └──► LiveKit (mídia WebRTC)
-```
+## ⭐ Projetos em destaque
 
-[![ReallyMeet-back](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=ReallyMeet-back&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/ReallyMeet-back)
-[![Really-mobile](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-mobile&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/Really-mobile)
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+<h3 align="center">🎥 Really Meet</h3>
+<p align="center"><em>Videoconferência em tempo real</em></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/WebRTC-LiveKit-ff4b4b?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Multiplataforma-Android%20%2B%20API-58a6ff?style=flat-square"/>
+</p>
 
-### URL Shortener — encurtador serverless na AWS
+<p align="justify">
+Ecossistema para salas online com <strong>áudio, vídeo, chat e compartilhamento de tela</strong>. API central em produção e cliente Android nativo alinhado à mesma experiência do desktop/web.
+</p>
 
-Encurtamento de URLs com **Java 17** e arquitetura **serverless**: API Gateway + Lambda, persistência em **S3**, redirecionamento HTTP e infraestrutura como código com **Terraform**.
+<p align="center">
+  <a href="https://github.com/PedroDmMaia/ReallyMeet-back"><strong>ReallyMeet-back</strong></a> · NestJS, Prisma, JWT, LiveKit<br/>
+  <a href="https://github.com/PedroDmMaia/Really-mobile"><strong>Really-mobile</strong></a> · Kotlin, Compose, Hilt
+</p>
 
-- Criação de links curtos com código customizado e data de expiração
-- Redirect `302` / `410` para URLs expiradas
-- CI com GitHub Actions e deploy via Terraform
+</td>
+<td width="50%" valign="top">
 
-[![URL-shortener](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=URL-shortener&theme=github_dark&hide_border=true&bg_color=0d1117)](https://github.com/PedroDmMaia/URL-shortener)
+<h3 align="center">🔗 URL Shortener</h3>
+<p align="center"><em>Encurtador serverless na AWS</em></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Serverless-Lambda-ff9900?style=flat-square"/>
+  <img src="https://img.shields.io/badge/IaC-Terraform-844fba?style=flat-square"/>
+</p>
 
-`Java 17` · `AWS Lambda` · `API Gateway` · `Amazon S3` · `Terraform` · `Maven`
+<p align="justify">
+API em <strong>Java 17</strong> para criar URLs curtas, persistir metadados no <strong>S3</strong> e redirecionar com regras de expiração. Infra versionada em Terraform e pipeline com <strong>GitHub Actions</strong>.
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/PedroDmMaia/URL-shortener"><strong>Ver repositório →</strong></a>
+</p>
 
-## Stack que uso no dia a dia
+<br/>
 
-**Frontend:** React · Next.js · Angular · Tailwind CSS  
+<p align="center">
+  <code>API Gateway</code> · <code>Lambda</code> · <code>S3</code><br/>
+  <code>302</code> redirect · <code>410</code> quando expira
+</p>
 
-**Backend:** Node.js · NestJS · Java · Prisma · REST  
+</td>
+</tr>
+</table>
 
-**Mobile & real-time:** Kotlin · Compose · WebRTC · LiveKit  
-
-**Cloud & DevOps:** AWS · Docker · Terraform · Git · GitHub Actions  
-
----
+<br/>
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=PedroDmMaia&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff)
+```mermaid
+graph LR
+  M[📱 Android] --> A[⚡ NestJS API]
+  A --> D[(🗄️ MySQL)]
+  A --> L[🎬 LiveKit]
+```
+
+<sub>Arquitetura do <strong>Really Meet</strong></sub>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![ReallyMeet-back](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=ReallyMeet-back&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/ReallyMeet-back)
+[![Really-mobile](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=Really-mobile&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/Really-mobile)
+
+[![URL-shortener](https://github-readme-stats.vercel.app/api/pin/?username=PedroDmMaia&repo=URL-shortener&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/PedroDmMaia/URL-shortener)
+
+</div>
+
+<br/>
+
+## 🛠 Tecnologias
+
+<div align="center">
+
+[![Skills](https://skillicons.dev/icons?i=kotlin,java,ts,nodejs,nestjs,react,nextjs,angular,aws,docker,terraform,mysql,git,githubactions&perline=7)](https://skillicons.dev/icons)
+
+</div>
+
+<br/>
+
+## 📊 GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=PedroDmMaia&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-streak-stats.demolab.com/?user=PedroDmMaia&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b72&currStreakLabel=58a6ff&sideNums=c9d1d9&currStreakNum=58a6ff&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroDmMaia&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PedroDmMaia&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true" alt="Activity Graph"/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,58a6ff,1f6feb,8957e5&height=120&section=footer&text=Vamos%20construir%20algo%20juntos%3F%20%E2%86%92%20pedrodelmonico%40hotmail.com&fontSize=18&fontColor=ffffff&animation=twinkling"/>
 
 </div>
